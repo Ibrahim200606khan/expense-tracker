@@ -1,1 +1,1 @@
-# expense-tracker
+A basic expenses tracker, built in C
